@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yasseen Mohamed</title>
-<meta name="description" content="Automation engineer in Riyadh. I make systems agree on the numbers: POS and ERP integrations, and Counterly, a cloud POS for Saudi and Egyptian shops.">
+<meta name="description" content="Automation engineer in Riyadh: 55 POS and ERP integration workflows for 7 clients, synced within 0.0001% of source totals, and Counterly, a cloud POS for Saudi and Egyptian shops.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23007aff'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3EYM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,6 +201,16 @@ h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.015em;margin
 @keyframes bump{50%{transform:scale(1.25)}}
 .pay-note{font-size:13px;color:#6ee7b7;margin-top:12px;min-height:20px}
 
+#work .job::before{display:none}
+/* highlights */
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+@media (max-width:900px){.hl{grid-template-columns:1fr}}
+.hcard{padding:28px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
+.hcard:hover{transform:translateY(-4px)}
+.hn{font-size:54px;line-height:1;font-weight:700;letter-spacing:-.03em;background:linear-gradient(90deg,#007aff,#5ac8fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hcard h3{margin:8px 0 8px;font-size:19px;font-weight:600}
+.hcard p{margin:0;color:var(--ink-2);font-size:15px}
+
 /* product tour */
 .tour{display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start}
 @media (max-width:980px){.tour{grid-template-columns:1fr}.tour-list{order:2}}
@@ -276,9 +286,7 @@ footer{background:var(--navy);color:#6f7fae;text-align:center;font-size:13px;pad
 
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top"><b>YM</b>Yasseen Mohamed</a>
-  <div class="links">
-    <a href="#work">Work</a><a href="#integrations">Integrations</a><a href="#counterly">Counterly</a><a href="#tour">Tour</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
-  </div>
+  <div class="links"><a href="#highlights">Highlights</a><a href="#tour">Counterly</a><a href="#work">Experience</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero" id="top">
@@ -287,14 +295,14 @@ footer{background:var(--navy);color:#6f7fae;text-align:center;font-size:13px;pad
     <div>
       <div class="who"><img class="avatar" src="img/me.jpg" alt="Yasseen Mohamed" width="110" height="110" id="heroPhoto" title="Click to enlarge"><div><div class="who-name">Yasseen Mohamed</div><span class="pill"><i></i>Automation Engineer · Riyadh</span></div></div>
       <h1>I make systems <span class="grad">agree on the numbers.</span></h1>
-      <p class="lead">I connect POS and ERP systems that were never built to talk to each other, and I prove they still match after they've gone live. On the side, I'm building Counterly, a cloud POS for shops in Saudi Arabia and Egypt.</p>
+      <p class="lead">Automation engineer shipping POS and ERP integrations for live clients in Riyadh, and the solo builder of Counterly, the cloud POS that won my university's Best Degree Project.</p>
       <div class="btns">
-        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn primary" href="#highlights">See highlights</a>
         <a class="btn ghost" href="Yasseen_Mohamed_CV.pdf" download>Download CV</a>
       </div>
     </div>
-    <div class="recon" aria-label="Animation: a reconciliation run matching POS sales to ERP records and catching a missing one">
-      <div class="recon-head"><b>Nightly reconciliation</b><span class="status" id="rstatus">Running…</span></div>
+    <div class="recon" aria-label="Animation: a daily control total holds an outlet that is off by SAR 12.50 until the unmapped item is mapped and re-run">
+      <div class="recon-head"><b>Daily control total</b><span class="status" id="rstatus">Running…</span></div>
       <div class="cols"><span>POS sales</span><span></span><span>ERP records</span></div>
       <div class="rows" id="rows"></div>
       <div class="recon-foot"><span>POS <b id="tpos">0.00</b></span><span>ERP <b id="terp">0.00</b></span></div>
@@ -305,126 +313,50 @@ footer{background:var(--navy);color:#6f7fae;text-align:center;font-size:13px;pad
 <div class="stats"><div class="wrap">
   <div class="stat-grid reveal">
     <div class="stat"><div class="n" data-count="3.81" data-dec="2">0</div><div class="l">CGPA, First Class Honours</div></div>
-    <div class="stat"><div class="n" data-count="9">0</div><div class="l">POS and ERP systems integrated</div></div>
-    <div class="stat"><div class="n" data-count="1400" data-suffix="+">0</div><div class="l">automated tests on Counterly</div></div>
-    <div class="stat"><div class="n" data-count="2">0</div><div class="l">university awards for Counterly</div></div>
+    <div class="stat"><div class="n" data-count="7">0</div><div class="l">clients live</div></div>
+    <div class="stat"><div class="n" data-count="40" data-suffix="+">0</div><div class="l">locations synced daily</div></div>
+    <div class="stat"><div class="n">#1</div><div class="l">degree project, SEGi University</div></div>
   </div>
 </div></div>
 
-<section id="about" style="padding-bottom:0"><div class="wrap">
-  <div class="about reveal">
-    <img src="img/me.jpg" alt="Yasseen Mohamed" width="200" height="200" loading="lazy" id="mephoto" title="Click to enlarge">
-    <div>
-      <span class="eyebrow">About me</span>
-      <p class="about-lead">I'm Yasseen, a software engineer in Riyadh. I like the unglamorous part of software: two systems that have to agree, a sale that can't happen twice, nothing shipped until it's proven.</p>
-      <p class="about-sub">By day I connect POS and ERP systems at Trustangle. The rest of the time I'm building Counterly, one tested step at a time.</p>
-    </div>
-  </div>
-</div></section>
-
-<section id="work"><div class="wrap">
-  <div class="reveal"><span class="eyebrow">Experience</span>
-  <h2>Integrations that real businesses run on</h2>
-  <p class="sub">I joined Trustangle as an intern and stayed on as an engineer. My work is getting sales, stock and accounting data from one system into another without losing anything.</p></div>
-  <div class="timeline" id="tl"><div class="fill" id="tlfill"></div>
-    <div class="job reveal">
-      <div class="job-top"><h3>Trustangle · Wateen platform</h3><span class="when">Apr 2026 to present · Riyadh</span></div>
-      <div class="role-steps"><span class="tag">Automation Engineer · Oct 2026 to now</span><span class="tag">Intern · Apr to Sep 2026</span></div>
-      <ul class="wins">
-        <li><span>Connected a golf club group's <b>on-premise Infrasys POS</b> through a read-only agent on their server and n8n. Every outlet's sales now post daily, deduplicated, with <b>totals matched to the cent</b>.</span></li>
-        <li><span>Shipped live <b>Foodics, Revel and SnaPOS</b> integrations for restaurant clients, syncing menus, modifiers and sales into inventory and stock, checked against the source POS.</span></li>
-        <li><span>Delivered integrations with <b>NetSuite, Oracle Fusion, QuickBooks Online, Odoo and Xero</b>: purchase orders, goods receipts, vendor bills, credits and journals, over OAuth 1.0 TBA, OAuth 2.0 and NetSuite RESTlets.</span></li>
-        <li><span>Built a backfill and reconciliation workflow that matched 54 Oracle Fusion goods receipts to their orders and <b>caught 10 the live sync had missed</b>, before they reached the client's books.</span></li>
-        <li><span>Ran requirement and account-mapping calls with clients, then wrote the <b>Integration Design Documents</b> they signed off before go-live.</span></li>
-      </ul>
-    </div>
-  </div>
-</div></section>
-
-<section id="integrations" style="padding-top:0"><div class="wrap">
-  <div class="reveal"><span class="eyebrow">Integration map</span>
-  <h2>Nine systems, one source of truth</h2>
-  <p class="sub">Tap a system to see what I connected and how.</p></div>
-  <div class="map-grid reveal">
-    <div class="map" id="map">
-      <svg viewBox="0 0 640 460" id="mapsvg" role="group" aria-label="Systems connected to the Wateen platform"></svg>
-    </div>
-    <div class="detail" id="detail" aria-live="polite">
-      <div class="k">Hub</div><h3>Wateen</h3>
-      <p>The inventory and cost platform everything feeds into. POS sales come in on the left, accounting goes out on the right.</p>
-      <div class="chips"><span class="chip">n8n</span><span class="chip">REST</span><span class="chip">JSON / XML</span><span class="chip">Reconciliation</span></div>
-      <div class="hint">Select any system on the map.</div>
-    </div>
-  </div>
-</div></section>
-
-<section class="cty" id="counterly"><div class="wrap">
-  <div class="reveal"><span class="eyebrow" style="color:#6db3ff">Project · Dec 2025 to present</span>
-  <h2>Counterly: a cloud POS I'm building on my own</h2>
-  <p class="sub">A cloud POS and inventory system for pharmacies and retailers in Saudi Arabia and Egypt, on web, Android, iOS and iPad, in Arabic and English. My rule: nothing reaches a shop until it's proven.</p></div>
-  <div class="cty-grid">
-    <div class="reveal">
-      <div class="tabs" role="tablist">
-        <button class="on" data-shot="0" role="tab" aria-selected="true">Till</button>
-        <button data-shot="1" role="tab" aria-selected="false">Owner's day</button>
-        <button data-shot="2" role="tab" aria-selected="false">عربي · Dark</button>
-      </div>
-      <div class="stage">
-        <div class="shot on tablet"><img src="img/till.png" alt="Counterly till on a tablet: product grid and the current sale" loading="lazy"></div>
-        <div class="shot phone"><img src="img/home-en.png" alt="Counterly owner home screen: today's sales, profit and what needs attention" loading="lazy"></div>
-        <div class="shot phone"><img src="img/home-ar-dark.png" alt="The same home screen in Arabic, dark mode" loading="lazy"></div>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="feats">
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><div><h4>ZATCA Phase 2 e-invoicing</h4><p>Signed on the server and validated in ZATCA's sandbox.</p></div></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4"/></svg></div><div><h4>Medicine scanning</h4><p>GS1 DataMatrix codes, and expired packs are blocked at the till.</p></div></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>Every branch locked down</h4><p>PostgreSQL row-level security on every table, and a test that fails if any function skips the branch check.</p></div></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><div><h4>Reordering that learns</h4><p>Nightly reorder levels per branch from sales rate, demand swings and supplier lead time.</p></div></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg></div><div><h4>Built with an agentic AI workflow</h4><p>Claude Code sub-agents for research, adversarial reviews and building. Every change is gated by 1,400+ tests and mutation testing.</p></div></div>
-      </div>
-      <div class="paydemo">
-        <h4>Try it: tap Pay as many times as you like</h4>
-        <p>Every sale carries one key, so a nervous double tap or a dropped connection never charges twice.</p>
-        <div class="payrow">
-          <button class="paybtn" id="pay">Pay SAR 151.00</button>
-          <div class="counters"><div>Taps<b id="taps">0</b></div><div class="sales">Sales recorded<b id="sales">0</b></div></div>
-        </div>
-        <div class="pay-note" id="paynote"></div>
-      </div>
-    </div>
+<section id="highlights"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">Highlights</span><h2>Three things worth your minute</h2></div>
+  <div class="hl reveal">
+    <div class="hcard"><div class="hn">55</div><h3>integration workflows in 6 months</h3><p>POS and ERP integrations for 7 clients across 40+ locations, from the first requirement call to production. A new client on a known system goes live in about 5 days, thanks to templates I built.</p></div>
+    <div class="hcard"><div class="hn">0.0001%</div><h3>from the source POS totals</h3><p>Millions of riyals in sales synced every month, with 9,000+ sales on a peak day. Control totals refuse to post any day that is off by even SAR 1.</p></div>
+    <div class="hcard"><div class="hn">1,600+</div><h3>tests gate my AI agents</h3><p>I build Counterly with a team of AI agents: builders in isolated git worktrees, adversarial reviewers that attack every change, and mutation testing before anything merges.</p></div>
   </div>
 </div></section>
 
 <section id="tour"><div class="wrap">
   <div class="reveal"><span class="eyebrow">Product tour</span>
-  <h2>Reports a shop owner would actually use</h2>
-  <p class="sub">Real screens from Counterly's demo supermarket: 3,000 products and about 5,000 sales a month. Each report turns raw sales into a decision the owner can act on today.</p></div>
+  <h2>Counterly, in four screens</h2>
+  <p class="sub">A ZATCA-validated cloud POS for Saudi and Egyptian shops, built by me and my AI agents. Real screens from the demo supermarket: 3,000 products, 5,000 sales a month.</p></div>
   <div class="tour reveal">
     <div class="tour-list" role="tablist">
       <button class="tstep on" data-i="0" role="tab" aria-selected="true">
         <span class="tbar"><i></i></span>
         <b>Product matrix</b>
-        <span>Every product sorted by how much it sells and how much it earns, with the next step written out in plain words, like the exact price that brings a product up to the shop's average margin.</span>
-        <em>Under the hood: one PostgreSQL report, limited to the branches the person is allowed to see.</em>
+        <span>Every product sorted by sales and margin, with the next step in plain words.</span>
+        <em>Under the hood: One PostgreSQL report, scoped to the branches you may see.</em>
       </button>
       <button class="tstep" data-i="1" role="tab" aria-selected="false">
         <span class="tbar"><i></i></span>
         <b>Sales report</b>
-        <span>SAR 1.79M last month, compared day by day with the month before, plus the busiest hours, top movers and how customers paid.</span>
-        <em>Under the hood: totals worked out in the database, and every figure can be exported.</em>
+        <span>SAR 1.79M last month, day by day against the month before.</span>
+        <em>Under the hood: Totals computed in the database; every figure exportable.</em>
       </button>
       <button class="tstep" data-i="2" role="tab" aria-selected="false">
         <span class="tbar"><i></i></span>
         <b>Financial performance</b>
-        <span>A full profit and loss: VAT collected, cost of goods, stock losses by reason and expenses by category, down to net profit.</span>
-        <em>Under the hood: every line adds up from the till total to the profit, the same way I check integrations.</em>
+        <span>A full profit and loss, from the till total down to net profit.</span>
+        <em>Under the hood: Every line reconciles, the way I check integrations.</em>
       </button>
       <button class="tstep" data-i="3" role="tab" aria-selected="false">
         <span class="tbar"><i></i></span>
         <b>Demand forecast</b>
-        <span>Expected sales for the next 30 days and exactly what to order, across all 3,000 products.</span>
-        <em>Under the hood: a nightly job sets reorder levels per branch from sales rate, demand swings and supplier lead time.</em>
+        <span>What to order for the next 30 days, across 3,000 products.</span>
+        <em>Under the hood: A nightly job per branch: sales rate, demand swings, lead time.</em>
       </button>
     </div>
     <div class="browser">
@@ -442,31 +374,16 @@ footer{background:var(--navy);color:#6f7fae;text-align:center;font-size:13px;pad
 
 <div class="lightbox" id="lb" role="dialog" aria-label="Enlarged screenshot"><img id="lbimg" alt=""><button aria-label="Close" id="lbx">×</button></div>
 
-<section id="awards" style="padding-top:0"><div class="wrap">
-  <div class="reveal"><span class="eyebrow">Recognition</span><h2>Awards and education</h2></div>
-  <div class="awards reveal" style="margin-top:28px">
-    <div class="award"><div class="medal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></div><h3>Best Degree Project</h3><p>SEGi University, April 2026. Counterly ranked first among all final-year Software Engineering projects.</p></div>
-    <div class="award"><div class="medal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/></svg></div><h3>Diamond Award</h3><p>SEGi University, 2026. Best university project across degree, diploma and master's submissions.</p></div>
-  </div>
-  <div class="edu reveal">
-    <div><h3>B.IT (Hons) Software Engineering, SEGi University</h3><p>Kuala Lumpur · Sep 2023 to Aug 2026 · First Class Honours · Dean's List</p></div>
-    <div class="gpa">3.81<small> / 4.00</small></div>
-  </div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
-  <div class="reveal"><span class="eyebrow">Toolbox</span><h2>What I work with</h2></div>
-  <div class="skills reveal" style="margin-top:28px">
-    <div class="sk"><h4>Integration</h4><div class="chips"><span class="chip">n8n</span><span class="chip">REST APIs</span><span class="chip">JSON</span><span class="chip">XML</span><span class="chip">Postman</span><span class="chip">OpenAPI</span><span class="chip">OAuth 1.0 TBA</span><span class="chip">OAuth 2.0</span></div></div>
-    <div class="sk"><h4>Backend</h4><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">PL/pgSQL</span><span class="chip">Row-level security</span><span class="chip">PostgREST</span><span class="chip">Node.js</span><span class="chip">Firebase Auth</span></div></div>
-    <div class="sk"><h4>Languages</h4><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Dart</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">C++</span></div></div>
-    <div class="sk"><h4>Systems</h4><div class="chips"><span class="chip">NetSuite</span><span class="chip">Oracle Fusion</span><span class="chip">QuickBooks</span><span class="chip">Odoo</span><span class="chip">Xero</span><span class="chip">Foodics</span><span class="chip">Revel</span><span class="chip">Infrasys</span><span class="chip">ZATCA Phase 2</span><span class="chip">GS1</span></div></div>
-    <div class="sk"><h4>Testing</h4><div class="chips"><span class="chip">Unit</span><span class="chip">Widget</span><span class="chip">Integration</span><span class="chip">SQL tests</span><span class="chip">End-to-end API</span><span class="chip">Mutation testing</span></div></div>
-    <div class="sk"><h4>AI, cloud and tools</h4><div class="chips"><span class="chip">Claude Code</span><span class="chip">Multi-agent workflows</span><span class="chip">Flutter</span><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Git</span></div></div>
-  </div>
-  <div class="certs reveal">
-    <div class="cert"><b>AWS Certified Cloud Practitioner</b><span>Aug 2024</span></div>
-    <div class="cert"><b>Microsoft Azure Fundamentals AZ-900</b><span>Jan 2025</span></div>
+<section id="work" style="padding-top:0"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">Experience</span></div>
+  <div class="job reveal" style="margin-top:14px">
+    <div class="job-top"><h3>Trustangle · Wateen platform</h3><span class="when">Apr 2026 to present · Riyadh</span></div>
+    <div class="role-steps"><span class="tag">Automation Engineer · Oct 2026 to now</span><span class="tag">Intern · Apr to Sep 2026</span></div>
+    <ul class="wins">
+      <li><span>Shipped <b>55 integration workflows</b> across Foodics, Revel, SnaPOS, Infrasys, NetSuite, Oracle Fusion, QuickBooks, Odoo and Xero, from client calls and signed-off design docs to production.</span></li>
+      <li><span>Replaced <b>tens of hours a week</b> of manual waste posting with one automatic daily document per location.</span></li>
+      <li><span>Connected an <b>on-premise POS</b> through a read-only agent and n8n; built reusable templates that cut a new integration to <b>about 5 days</b>.</span></li>
+    </ul>
   </div>
 </div></section>
 
@@ -493,9 +410,8 @@ function onScroll(){
   const h = document.documentElement, max = h.scrollHeight - h.clientHeight;
   prog.style.width = (max ? h.scrollTop / max * 100 : 0) + '%';
   nav.classList.toggle('solid', h.scrollTop > 40);
-  const r = tl.getBoundingClientRect(), vh = innerHeight;
-  const p = Math.min(1, Math.max(0, (vh * .7 - r.top) / r.height));
-  tlfill.style.height = (p * (r.height - 12)) + 'px';
+  const vh = innerHeight;
+  if (tl && tlfill) { const r = tl.getBoundingClientRect(); const p = Math.min(1, Math.max(0, (vh * .7 - r.top) / r.height)); tlfill.style.height = (p * (r.height - 12)) + 'px'; }
   let cur = '';
   for (const a of navLinks){ const s = document.querySelector(a.getAttribute('href')); if (s && s.getBoundingClientRect().top < vh * .4) cur = a; }
   navLinks.forEach(a => a.classList.toggle('on', a === cur));
@@ -555,19 +471,20 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     for (let i = 0; i < data.length; i++){
       const [name, amt] = data[i];
       const el = document.createElement('div'); el.className = 'row';
-      el.innerHTML = `<span>${name}<br><small style="color:#8090bd">${fmt(amt)}</small></span><span class="mid"><span class="dot">…</span></span><span class="r">${i===missIdx?'missing':fmt(amt)}</span>`;
+      el.innerHTML = `<span>${name}<br><small style="color:#8090bd">${fmt(amt)}</small></span><span class="mid"><span class="dot">…</span></span><span class="r">${i===missIdx?fmt(amt-12.5):fmt(amt)}</span>`;
       rows.appendChild(el); els.push(el);
       await wait(60); el.classList.add('in');
       await wait(420);
       sp += amt; tpos.textContent = fmt(sp);
       if (i === missIdx){ el.classList.add('miss'); el.querySelector('.dot').textContent = '!'; }
-      else { el.classList.add('match'); el.querySelector('.dot').textContent = '✓'; se += amt; terp.textContent = fmt(se); }
+      else { el.classList.add('match'); el.querySelector('.dot').textContent = '✓'; }
+      se += (i === missIdx ? amt - 12.5 : amt); terp.textContent = fmt(se);
     }
-    st.className = 'status bad'; st.textContent = '1 record missing'; await wait(1600);
+    st.className = 'status bad'; st.textContent = 'Held: off by SAR 12.50'; await wait(1600);
     const m = els[missIdx]; m.classList.remove('miss'); m.classList.add('fixed','match');
     m.querySelector('.r').textContent = fmt(data[missIdx][1]); m.querySelector('.dot').textContent = '✓';
-    se += data[missIdx][1]; terp.textContent = fmt(se);
-    st.className = 'status ok'; st.textContent = 'Backfilled · matched to the cent';
+    se += 12.5; terp.textContent = fmt(se);
+    st.className = 'status ok'; st.textContent = 'Mapped, re-run · matched to the cent';
     await wait(3600); if (!reduce) run();
   }
   run();
@@ -576,6 +493,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 /* integration map */
 (function(){
   const svg = document.getElementById('mapsvg'), map = document.getElementById('map'), det = document.getElementById('detail');
+  if (!svg) return;
   const NS = 'http://www.w3.org/2000/svg';
   const sys = [
     {n:'Foodics', side:0, k:'Restaurant POS', d:'Menus, modifiers and sales synced into Wateen, so stock and inventory usage follow what was really sold.', c:['REST','Menu mapping','Sales sync']},
@@ -583,7 +501,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     {n:'SnaPOS', side:0, k:'Restaurant POS', d:'Sales and menu sync for a live restaurant client, with checks that every ticket arrives once.', c:['REST','Deduplication']},
     {n:'Infrasys', side:0, k:'On-premise POS', d:'A read-only agent on the club\'s own server pulls daily sales per outlet; n8n maps them by code, removes duplicates and reconciles totals to the cent.', c:['On-server agent','n8n','Read-only','Reconciliation']},
     {n:'NetSuite', side:1, k:'ERP', d:'Purchase orders, receipts, bills and journal entries, through custom RESTlets.', c:['OAuth 1.0 TBA','RESTlets','Journals']},
-    {n:'Oracle Fusion', side:1, k:'ERP', d:'Goods receipts matched to purchase orders. My backfill workflow caught 10 receipts the live sync had missed.', c:['REST','Backfill','Reconciliation']},
+    {n:'Oracle Fusion', side:1, k:'ERP', d:'Goods receipts, purchase orders and returns synced into AP invoices.', c:['REST','Backfill','Reconciliation']},
     {n:'QuickBooks', side:1, k:'Accounting', d:'Vendor bills, credits and journal entries from Wateen into QuickBooks Online.', c:['OAuth 2.0','Bills','Credits']},
     {n:'Odoo', side:1, k:'ERP', d:'Purchasing and receiving mapped both ways with account-level mapping agreed on client calls.', c:['JSON-RPC / REST','Account mapping']},
     {n:'Xero', side:1, k:'Accounting', d:'Bills, credits and journals posted with the client\'s chart of accounts.', c:['OAuth 2.0','Journals']}
@@ -629,6 +547,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 /* screenshot tabs */
 (function(){
   const btns = [...document.querySelectorAll('.tabs button')], shots = [...document.querySelectorAll('.shot')];
+  if (!btns.length) return;
   btns.forEach(b => b.addEventListener('click', () => {
     btns.forEach(x => { x.classList.toggle('on', x===b); x.setAttribute('aria-selected', x===b); });
     shots.forEach((s,i) => s.classList.toggle('on', i === +b.dataset.shot));
@@ -637,7 +556,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 /* pay demo */
 (function(){
-  const b = document.getElementById('pay'), t = document.getElementById('taps'), s = document.getElementById('sales'), note = document.getElementById('paynote');
+  const b = document.getElementById('pay'); if (!b) return; const _x = 0, t = document.getElementById('taps'), s = document.getElementById('sales'), note = document.getElementById('paynote');
   let taps = 0, sold = false;
   const bump = el => { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); };
   b.addEventListener('click', () => {
@@ -665,7 +584,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg');
   document.getElementById('bview').addEventListener('click', () => { lbimg.src = shots[i].src; lbimg.alt = shots[i].alt; lb.classList.add('on'); });
   lb.addEventListener('click', () => { lb.classList.remove('on'); lbimg.classList.remove('round'); });
-  ['mephoto','heroPhoto'].forEach(id => document.getElementById(id).addEventListener('click', e => { lbimg.src = e.target.src; lbimg.alt = e.target.alt; lbimg.classList.add('round'); lb.classList.add('on'); }));
+  ['mephoto','heroPhoto'].forEach(id => document.getElementById(id)?.addEventListener('click', e => { lbimg.src = e.target.src; lbimg.alt = e.target.alt; lbimg.classList.add('round'); lb.classList.add('on'); }));
   addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
 })();
 
